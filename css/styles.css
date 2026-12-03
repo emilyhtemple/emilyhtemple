@@ -11148,3 +11148,29 @@ footer.footer .social-link:hover {
 .portfolio-item .caption-content p {
     color: #ffffff;
 }
+.portfolio-item .caption {
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: flex-start;
+}
+
+.portfolio-item .caption-content {
+    width: 100%;
+    max-width: none;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 1.25rem 1rem;
+    background: #0a2a43;
+    color: #ffffff;
+    text-align: center;
+}
+
+.portfolio-item .caption-content .h2,
+.portfolio-item .caption-content p {
+    color: #ffffff;
+}
