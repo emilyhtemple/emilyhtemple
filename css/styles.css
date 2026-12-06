@@ -11150,3 +11150,7 @@ footer.footer .social-link:hover {
   color: #fff;
   background-color: #0a2a43;
 }
+
+.portfolio-item {
+  border: 2px solid #0a2a43;
+}
