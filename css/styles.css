@@ -11041,7 +11041,7 @@ footer.footer .social-link:hover {
   margin: auto auto 1rem;
 }
 .portfolio-item {
-  border: 2px solid #ccc;
+  border: 3px solid #ccc;
   border-radius: 8px;
   overflow: hidden;
   background-color: #fff;
@@ -11143,4 +11143,27 @@ footer.footer .social-link:hover {
   width: 100%;
   margin: 0;
   box-sizing: border-box;
+}
+
+.portfolio-item .caption {
+  top: 0;
+  right: 0;
+  bottom: auto;
+  left: 0;
+  width: 100%;
+  height: auto;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+  background-color: #0a2a43;
+}
+
+.portfolio-item .caption .caption-content {
+  width: 100%;
+  margin: 0;
+  box-sizing: border-box;
+  text-align: center;
+  color: #fff;
+  background-color: #0a2a43;
 }
