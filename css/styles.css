@@ -11047,8 +11047,11 @@ footer.footer .social-link:hover {
   background-color: rgba(33, 37, 41, 0.2);
   position: absolute;
   top: 0;
-  bottom: 0;
-  z-index: 1;
+  bottom: auto;
+  left: 0;
+  right: 0;
+  width: 100%;
+  z-index: 2;
 }
 .portfolio-item .caption .caption-content {
   color: #fff;
