@@ -11040,6 +11040,13 @@ footer.footer .social-link:hover {
   max-width: 530px;
   margin: auto auto 1rem;
 }
+.portfolio-item {
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #fff;
+  box-sizing: border-box;
+}
 .portfolio-item .caption {
   display: flex;
   height: 100%;
@@ -11177,15 +11184,4 @@ footer.footer .social-link:hover {
 .portfolio-item .caption-content p {
     color: #ffffff;
 }
-.portfolio-item {
-  border: 2px solid #ccc;
-  border-radius: 8px;
-  overflow: hidden;
-  background-color: #fff;
-  box-sizing: border-box;
-}
 
-.portfolio-item img {
-  display: block;
-  width: 100%;
-}
