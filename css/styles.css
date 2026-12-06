@@ -11184,4 +11184,18 @@ footer.footer .social-link:hover {
 .portfolio-item .caption-content p {
     color: #ffffff;
 }
+.portfolio-item {
+  position: relative;
+}
 
+.portfolio-item .caption {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: auto;
+  left: 0;
+  width: 100%;
+  box-sizing: border-box;
+  z-index: 2;
+  align-items: flex-start;
+}
