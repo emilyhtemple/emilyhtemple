@@ -11174,3 +11174,15 @@ footer.footer .social-link:hover {
 .portfolio-item .caption-content p {
     color: #ffffff;
 }
+.portfolio-item {
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #fff;
+  box-sizing: border-box;
+}
+
+.portfolio-item img {
+  display: block;
+  width: 100%;
+}
