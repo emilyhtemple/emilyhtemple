@@ -11199,3 +11199,9 @@ footer.footer .social-link:hover {
   z-index: 2;
   align-items: flex-start;
 }
+
+.portfolio-item .caption .caption-content {
+  width: 100%;
+  margin: 0;
+  box-sizing: border-box;
+}
